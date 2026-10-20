@@ -8,7 +8,7 @@
 #  Aucune bibliotheque Osmocom (Makefile:12). Outil de banc et de rejeu : il NE
 #  fait PAS camper le mobile (README.md, « Ce que ca ne fait pas »).
 #  C est aussi CE script qu appellent le Dockerfile d osmo-operator (stage l1),
-#  son Dockerfile.run, start.sh, l ISO et l installation native
+#  son Dockerfile.run, start-docker.sh, l ISO et l installation native
 #  (install_modules/45-calypso.sh) : une seule liste de commandes.
 #
 #      ./install.sh                 tout : build, verify
